@@ -1,0 +1,16 @@
+:root{--bg:#121110;--fg:#ece6d8;--dim:#a89f8c;--acc:#b8382e;--card:#1b1917}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+header{text-align:center;margin-bottom:40px}
+header img{width:120px;height:120px;border-radius:50%}
+h1{font-size:2.2em;margin:.3em 0 .1em}
+h2{font-size:1.3em;margin-top:2em}
+.kreska{width:56px;height:3px;background:var(--acc);margin:14px auto}
+.dim{color:var(--dim)}
+a{color:#e8a39b}
+nav{text-align:center;margin:24px 0;font-family:Helvetica,Arial,sans-serif;font-size:.85em;letter-spacing:.12em;text-transform:uppercase}
+nav a{margin:0 10px;text-decoration:none}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}
+section{background:var(--card);border-radius:12px;padding:6px 24px 18px;margin:20px 0}
+footer{text-align:center;color:var(--dim);font-size:.85em;margin-top:48px}
